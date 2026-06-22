@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Gol Legend</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game">
+
+  <div class="topbar">
+    <div>Gols: <span id="score">0</span></div>
+    <div>Cliques: <span id="clicks">0</span></div>
+    <div>Nível: <span id="level">1</span> / 10</div>
+    <div>Poder: <span id="power">1</span></div>
+  </div>
+
+  <div class="layout">
+
+    <div class="play-area">
+
+      <div class="title">Gol Legend</div>
+
+      <div class="circle-bg"></div>
+
+      <div class="player-container">
+
+        <img
+          id="player"
+          src="jogador.png.png"
+          alt="Jogador"
+        >
+
+        <p>Clique para marcar gols</p>
+
+      </div>
+
+      <div id="float"></div>
+
+      <div id="msg"></div>
+
+    </div>
+
+    <div class="shop">
+
+      <h2>Upgrades</h2>
+
+      <div class="item" onclick="buy(0)">
+        <h3>Chute Treinado</h3>
+        <p>+1 de poder</p>
+        <span>Custo: <b id="c0">15</b></span>
+      </div>
+
+      <div class="item" onclick="buy(1)">
+        <h3>Academia</h3>
+        <p>+2 de poder</p>
+        <span>Custo: <b id="c1">40</b></span>
+      </div>
+
+      <div class="item" onclick="buy(2)">
+        <h3>Treinador</h3>
+        <p>+4 de poder</p>
+        <span>Custo: <b id="c2">80</b></span>
+      </div>
+
+      <div class="item" onclick="buy(3)">
+        <h3>Patrocínio</h3>
+        <p>+8 de poder</p>
+        <span>Custo: <b id="c3">150</b></span>
+      </div>
+
+      <div class="item" onclick="buy(4)">
+        <h3>Bola de Ouro</h3>
+        <p>+15 de poder</p>
+        <span>Custo: <b id="c4">300</b></span>
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
